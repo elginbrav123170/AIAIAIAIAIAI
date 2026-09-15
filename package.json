@@ -1,0 +1,12 @@
+{
+  "name": "certificate-generator",
+  "version": "1.0.0",
+  "description": "Generate certificates from a list of names",
+  "main": "generate-certificates.js",
+  "scripts": {
+    "start": "node generate-certificates.js"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.5"
+  }
+}
